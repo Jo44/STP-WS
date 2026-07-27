@@ -1,0 +1,24 @@
+package fr.stp_ws.presentation.mapper;
+
+import fr.stp_ws.domain.exception.NotAssociatedException;
+import fr.stp_ws.presentation.error.ErrorCode;
+import fr.stp_ws.presentation.error.HTTPCode;
+import jakarta.ws.rs.ext.Provider;
+
+/**
+ * Exception mapper - Entity not associated
+ *
+ * @author Jo44
+ * @version 1.0 (27/07/2026)
+ * @since 27/07/2026
+ */
+@Provider
+public class NotAssociatedExceptionMapper extends AbstractExceptionMapper<NotAssociatedException> {
+
+	/**
+	 * Constructor
+	 */
+	public NotAssociatedExceptionMapper() {
+		super(HTTPCode.Conflict, ErrorCode.NOT_ASSOCIATED);
+	}
+}
